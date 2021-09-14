@@ -6,6 +6,7 @@ El administrador además de poder agregar canales de TV, puede ingresar a cualqu
 
 
 CLIENTE: David Santiago Albarracín Rodríguez.
+
 INGENIERO: Carlos Steven Zapata Moreno.
 
 | Requerimientos | Versión |
