@@ -1,7 +1,7 @@
 | No. | Descripción |
 |------|-----|
 | 1 | El administrador además de poder agregar canales de TV. |
-| 2 | Al crear un canal se debe crear una parrilla de canales de mínimo 4 horas de duración. |
+| 2 | Al crear un canal se debe crear una parrilla de programas de mínimo 4 horas de duración. |
 | 3 | El canal que este agregado debe de poderse modificar la parrilla de canales. |
 | 4 | Dentro de las modificaciones se debe poder crear una parrilla nueva. |
 | 5 | Dentro de las modificaciones se debe poder editar la parrilla de canales. |
