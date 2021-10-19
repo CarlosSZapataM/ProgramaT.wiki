@@ -13,5 +13,8 @@
 #### Construcción
 * [Url Entrega](Url)
 * [Resultado de ejecución de pruebas](Pruebas)
-* [Url Ajustes Pruebas](Ajustes)
+* [Url Ajustes Pruebas](Ajustes_construccion)
 #### Implementación 
+* [Url Produccion](Url_produccion)
+* [Acta de entrega](Acta_de_entrega)
+* [Url Ajustes Pruebas](Ajustes_implementacion)
