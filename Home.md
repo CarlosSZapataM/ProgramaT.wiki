@@ -12,4 +12,6 @@ CLIENTE: David Santiago Albarracín Rodríguez.
 
 INGENIERO: Carlos Steven Zapata Moreno.
 
-
+| Requerimientos | Versión |
+|------|------|
+| JDK | 1.8 o superior |
