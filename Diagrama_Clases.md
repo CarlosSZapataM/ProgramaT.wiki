@@ -1,1 +1,1 @@
-![DiagramaClases drawio](https://user-images.githubusercontent.com/69946598/138528168-58254878-ac4d-451a-b4c9-5304070a8ad1.png)
+![DiagramaClases drawio](https://user-images.githubusercontent.com/69946598/138531066-7a8e7347-4fe9-4df8-95ce-b614678998b5.png)
