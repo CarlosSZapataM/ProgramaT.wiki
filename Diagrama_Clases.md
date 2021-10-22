@@ -1,1 +1,1 @@
-Estamos trabajando en ello
+![DiagramaClases drawio](https://user-images.githubusercontent.com/69946598/138528168-58254878-ac4d-451a-b4c9-5304070a8ad1.png)
