@@ -9,3 +9,8 @@
 | 4.3 | Se debe poder eliminar un programa de la parrilla en específico. |
 | 5 | Dentro de las modificaciones se debe poder eliminar la parrilla de programas del canal. |
 | 6 | Todos los datos modificados y guardados se deben almacenar en un archivo plano. |
+
+| Requerimientos | Versión |
+|------|------|
+| JDK | 1.8 o superior |
+| Persistencia | Archivo plano TXT |
