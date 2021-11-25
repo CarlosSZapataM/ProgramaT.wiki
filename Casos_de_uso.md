@@ -7,3 +7,5 @@ Código | Nombre | Prioridad |
 # Diagrama de los casos de uso
 
 ![Casos de uso](https://user-images.githubusercontent.com/69946598/138012134-f0570d1a-d4ec-40ae-ba23-daa4e2843f34.jpg)
+
+* [Home](Home)
