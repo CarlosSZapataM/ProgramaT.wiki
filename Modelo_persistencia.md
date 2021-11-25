@@ -1,0 +1,1 @@
+La persistencia con la que contara el proyecto se realizara mediantes archivos planos.
