@@ -1,4 +1,4 @@
-La persistencia con la que contara el proyecto se realizara mediante archivos planos, para ello se necesitara dos archivos los cuales se añadirán directamente a un package llamado scr, donde se encontraran dos archivos:
+La persistencia con la que contara el proyecto se realizara mediante archivos planos, para ello se necesitara dos archivos ubicados en la carpeta del proyecto, los archivos se llamaran:
 
 - canales.txt : es donde se almacenara la información de los canales que contara con un espacio de almacenamiento para id, nombre canal, numero canal.
 
@@ -18,4 +18,4 @@ La persistencia con la que contara el proyecto se realizara mediante archivos pl
 | hora inicio |
 | hora final|
 
-
+* [Home](Home)
