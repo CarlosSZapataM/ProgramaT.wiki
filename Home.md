@@ -19,15 +19,13 @@ INGENIERO: Carlos Steven Zapata Moreno.
 #### Diseño
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
-* Plan de pruebas
-* Modelo persistencia
-* Mapa de navegación
+* [Plan de pruebas](Plan_de_pruebas)
+* [Modelo persistencia](Modelo_persistencia)
+* [Mapa de navegación](Mapa_de_navegación)
 #### Construcción
-* Url Entrega
-* Resultado de ejecución de pruebas
-* Url Ajustes Pruebas
+* [Url Entrega](Url_Entrega)
+* [Resultado de ejecución de pruebas](Resultado_de_ejecución_de_pruebas)
 #### Implementación 
-* Url Produccion
-* Acta de entrega
-* Url Ajustes Pruebas
+* [Url Produccion](Url_Produccion)
+* [Acta de entrega](Acta_de_entrega)
 
