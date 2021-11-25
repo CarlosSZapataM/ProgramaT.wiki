@@ -16,5 +16,5 @@
 * Url Ajustes Pruebas
 #### Implementación 
 * Url Produccion
-* [Actadeentrega](Acta_de_entrega)
+* [Acta de entrega](Acta_de_entrega)
 * Url Ajustes Pruebas
