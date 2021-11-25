@@ -12,9 +12,7 @@
 * [Mapa de navegación](Mapa_de_navegación)
 #### Construcción
 * [Url Entrega](Url_Entrega)
-* Resultado de ejecución de pruebas
-* Url Ajustes Pruebas
+* [Resultado de ejecución de pruebas](Resultado de ejecución de pruebas)
 #### Implementación 
 * [Url Produccion](Url_Produccion)
 * [Acta de entrega](Acta_de_entrega)
-* Url Ajustes Pruebas
