@@ -11,7 +11,7 @@
 * Modelo persistencia
 * Mapa de navegación
 #### Construcción
-* Url Entrega
+* [Url Entrega](Url Entrega)
 * Resultado de ejecución de pruebas
 * Url Ajustes Pruebas
 #### Implementación 
