@@ -12,7 +12,7 @@
 * [Mapa de navegación](Mapa_de_navegación)
 #### Construcción
 * [Url Entrega](Url_Entrega)
-* [Resultado de ejecución de pruebas](Resultado de ejecución de pruebas)
+* [Resultado de ejecución de pruebas](Resultado_de_ejecución_de_pruebas)
 #### Implementación 
 * [Url Produccion](Url_Produccion)
 * [Acta de entrega](Acta_de_entrega)
