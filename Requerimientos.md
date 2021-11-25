@@ -15,3 +15,5 @@
 | RQ07 | El botón de volver que se encuentra en la ventana de los canales, llevará al administrador al menú principal. | David Santiago Albarracín Rodríguez. | Carlos Steven Zapata Moreno. |
 | RQ08 | El botón de salir que se encuentra en el menú principal, finaliza la ejecución del programa. | David Santiago Albarracín Rodríguez. | Carlos Steven Zapata Moreno. |
 | RQ09 | Al volver a ejecutar el programa, la información debe ser precargada con la que se guardó en la anterior ejecución. | David Santiago Albarracín Rodríguez. | Carlos Steven Zapata Moreno. |
+
+* [Home](Home)
