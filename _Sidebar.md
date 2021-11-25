@@ -7,7 +7,7 @@
 #### Diseño
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
-* Plan de pruebas
+* [Plan de pruebas](Plan_de_pruebas)
 * [Modelo persistencia](Modelo_persistencia)
 * Mapa de navegación
 #### Construcción
