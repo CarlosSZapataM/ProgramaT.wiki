@@ -9,7 +9,7 @@
 * [Diagrama de clases](Diagrama_Clases)
 * [Plan de pruebas](Plan_de_pruebas)
 * [Modelo persistencia](Modelo_persistencia)
-* Mapa de navegación
+* [Mapa de navegación](Mapa_de_navegación)
 #### Construcción
 * [Url Entrega](Url_Entrega)
 * Resultado de ejecución de pruebas
